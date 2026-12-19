@@ -1,0 +1,13 @@
+class: CivicQuestRow
+table: civic_quest
+fields:
+  recordkey: String
+  owner: String
+  payload: String
+  created: DateTime
+indexes:
+  civic_quest_key_idx:
+    fields: recordkey
+    unique: true
+  civic_quest_owner_idx:
+    fields: owner

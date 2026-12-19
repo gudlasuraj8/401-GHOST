@@ -1,0 +1,13 @@
+class: CivicExchangeRow
+table: civic_exchange
+fields:
+  recordkey: String
+  owner: String
+  payload: String
+  created: DateTime
+indexes:
+  civic_exchange_key_idx:
+    fields: recordkey
+    unique: true
+  civic_exchange_owner_idx:
+    fields: owner

@@ -1,0 +1,13 @@
+class: CivicWasteScanRow
+table: civic_waste_scan
+fields:
+  recordkey: String
+  owner: String
+  payload: String
+  created: DateTime
+indexes:
+  civic_waste_scan_key_idx:
+    fields: recordkey
+    unique: true
+  civic_waste_scan_owner_idx:
+    fields: owner

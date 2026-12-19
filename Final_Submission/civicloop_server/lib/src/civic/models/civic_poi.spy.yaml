@@ -1,0 +1,13 @@
+class: CivicPoiRow
+table: civic_poi
+fields:
+  recordkey: String
+  owner: String
+  payload: String
+  created: DateTime
+indexes:
+  civic_poi_key_idx:
+    fields: recordkey
+    unique: true
+  civic_poi_owner_idx:
+    fields: owner

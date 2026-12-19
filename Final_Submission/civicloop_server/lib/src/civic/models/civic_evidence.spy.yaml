@@ -1,0 +1,13 @@
+class: CivicEvidenceRow
+table: civic_evidence
+fields:
+  recordkey: String
+  owner: String
+  payload: String
+  created: DateTime
+indexes:
+  civic_evidence_key_idx:
+    fields: recordkey
+    unique: true
+  civic_evidence_owner_idx:
+    fields: owner

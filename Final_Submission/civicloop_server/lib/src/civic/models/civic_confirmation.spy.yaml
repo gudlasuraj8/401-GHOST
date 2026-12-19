@@ -1,0 +1,13 @@
+class: CivicConfirmationRow
+table: civic_confirmation
+fields:
+  recordkey: String
+  owner: String
+  payload: String
+  created: DateTime
+indexes:
+  civic_confirmation_key_idx:
+    fields: recordkey
+    unique: true
+  civic_confirmation_owner_idx:
+    fields: owner

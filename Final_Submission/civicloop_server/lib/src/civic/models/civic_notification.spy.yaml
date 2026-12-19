@@ -1,0 +1,13 @@
+class: CivicNotificationRow
+table: civic_notification
+fields:
+  recordkey: String
+  owner: String
+  payload: String
+  created: DateTime
+indexes:
+  civic_notification_key_idx:
+    fields: recordkey
+    unique: true
+  civic_notification_owner_idx:
+    fields: owner

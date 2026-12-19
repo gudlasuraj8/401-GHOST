@@ -1,0 +1,13 @@
+class: CivicRedemptionRow
+table: civic_redemption
+fields:
+  recordkey: String
+  owner: String
+  payload: String
+  created: DateTime
+indexes:
+  civic_redemption_key_idx:
+    fields: recordkey
+    unique: true
+  civic_redemption_owner_idx:
+    fields: owner

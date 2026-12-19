@@ -1,0 +1,13 @@
+class: CivicSessionRow
+table: civic_session
+fields:
+  recordkey: String
+  owner: String
+  payload: String
+  created: DateTime
+indexes:
+  civic_session_key_idx:
+    fields: recordkey
+    unique: true
+  civic_session_owner_idx:
+    fields: owner

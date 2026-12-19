@@ -1,0 +1,13 @@
+class: CivicVolunteerRow
+table: civic_volunteer
+fields:
+  recordkey: String
+  owner: String
+  payload: String
+  created: DateTime
+indexes:
+  civic_volunteer_key_idx:
+    fields: recordkey
+    unique: true
+  civic_volunteer_owner_idx:
+    fields: owner

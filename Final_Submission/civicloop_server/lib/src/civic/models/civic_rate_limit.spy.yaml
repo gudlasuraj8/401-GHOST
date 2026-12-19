@@ -1,0 +1,13 @@
+class: CivicRateLimitRow
+table: civic_rate_limit
+fields:
+  recordkey: String
+  owner: String
+  payload: String
+  created: DateTime
+indexes:
+  civic_rate_limit_key_idx:
+    fields: recordkey
+    unique: true
+  civic_rate_limit_owner_idx:
+    fields: owner

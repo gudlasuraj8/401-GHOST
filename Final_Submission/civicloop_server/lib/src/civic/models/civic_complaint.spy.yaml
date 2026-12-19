@@ -1,0 +1,13 @@
+class: CivicComplaintRow
+table: civic_complaint
+fields:
+  recordkey: String
+  owner: String
+  payload: String
+  created: DateTime
+indexes:
+  civic_complaint_key_idx:
+    fields: recordkey
+    unique: true
+  civic_complaint_owner_idx:
+    fields: owner

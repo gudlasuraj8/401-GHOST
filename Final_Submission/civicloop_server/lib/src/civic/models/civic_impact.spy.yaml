@@ -1,0 +1,13 @@
+class: CivicImpactRow
+table: civic_impact
+fields:
+  recordkey: String
+  owner: String
+  payload: String
+  created: DateTime
+indexes:
+  civic_impact_key_idx:
+    fields: recordkey
+    unique: true
+  civic_impact_owner_idx:
+    fields: owner

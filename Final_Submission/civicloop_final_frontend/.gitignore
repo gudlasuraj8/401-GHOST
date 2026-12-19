@@ -1,0 +1,16 @@
+# Flutter / Dart
+.dart/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec.lock
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Web / misc
+*.log
+.DS_Store
